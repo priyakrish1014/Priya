@@ -1,0 +1,470 @@
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Stay Hotel - Management</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        .header {
+            background-color: #004080;
+            color: white;
+            padding: 10px;
+            text-align: center;
+        }
+        .section {
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            padding: 10px;
+            background-color: white;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 5px;
+        }
+        button {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h2>Grand Stay Hotel Management</h2>
+    <p>Welcome to Grand Stay Hotel - Excellence in Hospitality</p>
+</div>
+
+<!-- Room Booking -->
+<div class="section">
+    <h3>Book a Room</h3>
+    <form>
+        <label for="guest-name">Guest Name:</label>
+        <input type="text" id="guest-name" required>
+
+        <label for="contact">Contact Number:</label>
+        <input type="tel" id="contact" required>
+
+        <label for="room-type">Room Type:</label>
+        <select id="room-type">
+            <option value="deluxe">Deluxe Room</option>
+            <option value="executive">Executive Suite</option>
+            <option value="presidential">Presidential Suite</option>
+        </select>
+
+        <label for="checkin">Check-in Date:</label>
+        <input type="date" id="checkin" required>
+
+        <label for="checkout">Check-out Date:</label>
+        <input type="date" id="checkout" required>
+
+        <label for="special-request">Special Requests:</label>
+        <textarea id="special-request" rows="3"></textarea>
+
+        <button type="submit">Book Now</button>
+    </form>
+</div>
+
+<!-- Guest List -->
+<div class="section">
+    <h3>Current Guests</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Guest Name</th>
+                <th>Room Type</th>
+                <th>Check-in</th>
+                <th>Check-out</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Amit Kumar</td>
+                <td>Deluxe</td>
+                <td>2024-09-05</td>
+                <td>2024-09-10</td>
+                <td>Checked-in</td>
+            </tr>
+            <tr>
+                <td>Sneha Reddy</td>
+                <td>Executive Suite</td>
+                <td>2024-09-08</td>
+                <td>2024-09-15</td>
+                <td>Confirmed</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<!-- Hotel Services -->
+<div class="section">
+    <h3>Our Services</h3>
+    <ul>
+        <li>24/7 Room Service</li>
+        <li>Complimentary Wi-Fi</li>
+        <li>Swimming Pool & Gym</li>
+        <li>Restaurant & Bar</li>
+        <li>Laundry & Business Center</li>
+    </ul>
+</div>
+
+<div class="section">
+    <h3>Contact Us</h3>
+    <p>Grand Stay Hotel, Main Road, Bangalore, India</p>
+    <p>Phone: +91 80 12345678 | Email: reservations@grandstay.com</p>
+</div>
+
+</body>
+</html>
+ <title>Hotel Conference Hall Management</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #eef2f3;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+    }
+    .hall-container {
+      background-color: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      padding: 20px;
+      max-width: 700px;
+      margin: 20px auto;
+    }
+    .hall-container h2 {
+      color: #2980b9;
+    }
+    .details {
+      margin: 10px 0;
+    }
+    .book-btn {
+      padding: 10px 20px;
+      background-color: #27ae60;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .book-btn:hover {
+      background-color: #1e8449;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Conference Hall (AC) Details</h1>
+
+  <div class="hall-container">
+    <h2>Hall ID: C001</h2>
+    <div class="details"><strong>Type:</strong> AC Conference Hall</div>
+    <div class="details"><strong>Capacity:</strong> 150 People</div><title>Hotel Food Menu</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    table {
+      width: 80%;
+      margin: 20px auto;
+      border-collapse: collapse;
+      background-color: #fff;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    th, td {
+      padding: 12px 20px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+    th {
+      background-color: #2980b9;
+      color: #fff;
+    }
+    tr:hover {
+      background-color: #f1f1f1;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Hotel Food Menu & Price List</h1>
+
+  <table>
+    <tr>
+      <th>Food Item</th>
+      <th>Category</th>
+      <th>Price (?)</th>
+    </tr>
+    <tr>
+      <td>Veg Biryani</td>
+      <td>Main Course</td>
+      <td>120</td>
+    </tr>
+    <tr>
+      <td>Chicken Biryani</td>
+      <td>Main Course</td>
+      <td>180</td>
+    </tr>
+    <tr>
+      <td>Paneer Butter Masala</td>
+      <td>Main Course</td>
+      <td>150</td>
+    </tr>
+<title>Indoor Games Hall Details</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #eef;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+    }
+    table {
+      width: 80%;
+      margin: 20px auto;
+      border-collapse: collapse;
+      background-color: #fff;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    th, td {
+      padding: 12px 20px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+    th {
+      background-color: #34495e;
+      color: #fff;
+    }
+    tr:hover {
+      background-color: #f9f9f9;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Indoor Games Hall (AC) - Hotel Facility</h1>
+
+  <table>
+    <tr>
+      <th>Game</th>
+      <th>Capacity</th>
+      <th>Timings</th>
+      <th>Price per Hour (?)</th>
+    </tr>
+    <tr>
+      <td>Table Tennis</td>
+      <td>4 People</td>
+      <td>9 AM - 9 PM</td>
+      <td>150</td>
+    </tr>
+    <tr>
+      <td>Carrom</td>
+      <td>4 People</td>
+      <td>10 AM - 8 PM</td>
+      <td>100</td>
+    </tr>
+    <tr>
+      <td>Chess</td>
+      <td>2 People</td><title>Indoor Games Hall Details</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #eef;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+    }
+    table {
+      width: 80%;
+      margin: 20px auto;
+      border-collapse: collapse;
+      background-color: #fff;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    th, td {
+      padding: 12px 20px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+    th {
+      background-color: #34495e;
+      color: #fff;
+    }
+    tr:hover {
+      background-color: #f9f9f9;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Indoor Games Hall (AC) - Hotel Facility</h1>
+
+  <table>
+    <tr>
+      <th>Game</th>
+      <th>Capacity</th>
+      <th>Timings</th>
+      <th>Price per Hour (?)</th>
+    </tr>
+    <tr>
+      <td>Table Tennis</td>
+      <td>4 People</td>
+      <td>9 AM - 9 PM</td>
+      <td>150</td>
+    </tr>
+    <tr>
+      <td>Carrom</td>
+      <td>4 People</td>
+      <td>10 AM - 8 PM</td>
+      <td>100</td>
+    </tr>
+    <tr>
+      <td>Chess</td>
+      <td>2 People</td><title>Theater Hall (AC) Details</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f8fc;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+    }
+    table {
+      width: 80%;
+      margin: 30px auto;
+      border-collapse: collapse;
+      background-color: #fff;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    th, td {
+      padding: 14px;
+      text-align: left;
+      border-bottom: 1px solid #ccc;
+    }
+    th {
+      background-color: #2980b9;
+      color: white;
+    }
+    tr:hover {
+      background-color: #ecf0f1;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Hotel Theater Hall (AC) - Facility Details</h1>
+
+  <table>
+    <tr>
+      <th>Hall Name</th>
+      <th>Seating Capacity</th>
+      <th>Screen Size</th>
+      <th>Timings</th>
+      <th>Price per Hour (?)</th>
+    </tr>
+    <tr>
+      <td>Grand Theater Hall</td>
+      <td>150 People</td>
+      <td>30 ft x 15 ft</td>
+      <td>10 AM - 10 PM</td>
+      <td>3,500</td>
+    </tr>
+    <tr>
+      <td>Elite Mini Theater</td>
+      <td>50 People</td>
+      <td>15 ft x 10 ft</td>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hotel Parking Details</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f4f8;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+    }
+    table {
+      width: 80%;
+      margin: 30px auto;
+      border-collapse: collapse;
+      background-color: #fff;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    th, td {
+      padding: 14px;
+      text-align: left;
+      border-bottom: 1px solid #ccc;
+    }
+    th {
+      background-color: #34495e;
+      color: white;
+    }
+    tr:hover {
+      background-color: #ecf0f1;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Hotel Parking Details</h1>
+
+  <table>
+    <tr>
+      <th>Parking Type</th>
+      <th>Capacity</th>
+      <th>Charges</th>
+      <th>Security</th>
+      <th>Availability</th>
+    </tr>
+    <tr>
+      <td>Two-Wheeler</td>
+      <td>50 Vehicles</td>
+      <td>Free</td>
+      <td>24/7 CCTV</td>
+      <td>Yes</td>
+    </tr>
+    <tr>
+      <td>Four-Wheeler</td>
+      <td>100 Vehicles</td>
+      <td>?50 per day</td>
+      <td>Guard + CCTV</td>
+      <td>Yes</td>
+    </tr>
+    <tr>
